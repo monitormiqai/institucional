@@ -162,7 +162,7 @@ body.assessment-open{overflow:hidden}
   display:block;
   width:70%;
   max-width:546px;
-  margin:8px 0 0;
+  margin:-58px 0 0;
   overflow:visible;
 }
 .hero-pillars img{
@@ -173,8 +173,8 @@ body.assessment-open{overflow:hidden}
   object-fit:contain;
 }
 @media(max-width:850px){
-  .hero-pillars{width:70%;max-width:532px;margin-top:22px}
+  .hero-pillars{width:70%;max-width:532px;margin-top:-28px}
 }
 @media(max-width:520px){
-  .hero-pillars{width:100%;max-width:100%;margin-top:22px}
+  .hero-pillars{width:100%;max-width:100%;margin-top:18px}
 }
