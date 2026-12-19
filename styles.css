@@ -24,3 +24,31 @@ body.assessment-open{overflow:hidden}
 
 /* Ajuste fino do cabeçalho desktop: preservar o logo sem quebrar os itens do menu */
 @media(min-width:851px){.site-header{gap:14px}.main-nav{gap:clamp(7px,.85vw,15px);font-size:clamp(11px,.72vw,12px)}.main-nav>a:not(.nav-cta){white-space:nowrap}.nav-assessment{padding:9px 11px;font-size:11px}.nav-cta{padding:10px 12px}}
+
+
+/* Imagens selecionadas da apresentação QAI — sem textos ou métricas dos slides */
+.hero-art{
+  background:
+    linear-gradient(90deg,rgba(14,35,52,.08),rgba(14,35,52,.02)),
+    url("assets/hero-respiracao.webp") center 42% / cover no-repeat;
+}
+.hero-art-note{
+  background:rgba(255,255,255,.94);
+  font-size:11px;
+  max-width:calc(100% - 30px);
+}
+.application-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.app-art.corporate{
+  background:
+    linear-gradient(0deg,rgba(17,39,58,.46),rgba(17,39,58,.08)),
+    url("assets/ambiente-escritorio.webp") center / cover no-repeat;
+}
+.app-art.health{
+  background:
+    linear-gradient(0deg,rgba(17,39,58,.46),rgba(17,39,58,.08)),
+    url("assets/ambiente-hospitalar.webp") center / cover no-repeat;
+}
+.app-art.corporate b,.app-art.health b{display:none}
+@media(max-width:1100px){.application-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:850px){.application-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.application-grid{grid-template-columns:1fr}.hero-art{min-height:315px;background-position:center 42%}}
