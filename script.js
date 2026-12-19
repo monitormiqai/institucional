@@ -41,6 +41,7 @@ if (year) year.textContent = new Date().getFullYear();
   let previousFocus = null;
 
   function openAssessment() {
+    if (typeof closeMenu === "function") closeMenu();
     previousFocus = document.activeElement;
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
