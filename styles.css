@@ -156,21 +156,25 @@ body.assessment-open{overflow:hidden}
 }
 
 
-/* Faixa original dos quatro pilares MIQAI na primeira seção */
+/* Faixa original dos quatro pilares MIQAI — destaque ampliado */
+.hero-copy{min-width:0}
 .hero-pillars{
   display:block;
-  width:min(100%,650px);
+  width:100%;
+  max-width:780px;
   margin-top:30px;
+  overflow:visible;
 }
 .hero-pillars img{
   display:block;
   width:100%;
+  max-width:none;
   height:auto;
   object-fit:contain;
 }
 @media(max-width:850px){
-  .hero-pillars{width:min(100%,620px);margin-top:26px}
+  .hero-pillars{width:100%;max-width:760px;margin-top:26px}
 }
 @media(max-width:520px){
-  .hero-pillars{width:100%;margin-top:22px}
+  .hero-pillars{width:100%;max-width:100%;margin-top:22px}
 }
